@@ -19,12 +19,15 @@ export interface Module {
   topics: Topic[];
 }
 
+export type SubjectCategory = "PC" | "PE" | "OE" | "LAB" | "BSC" | "ESC" | "HSMC";
+
 export interface Subject {
   id: string;
   code: string;
   name: string;
   branchId: string;
   semester: number;
+  category?: SubjectCategory;
   hasNotes?: boolean;
   modules: Module[];
 }

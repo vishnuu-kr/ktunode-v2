@@ -4,7 +4,17 @@ import React, { useEffect, useState, useMemo } from "react";
 import Link from "next/link";
 import Navbar from "@/components/Navbar";
 import { ALL_BRANCHES, CORE_BRANCHES } from "@/lib/branches";
-import type { Subject } from "@/lib/mockData";
+import type { Subject, SubjectCategory } from "@/lib/mockData";
+
+const CATEGORY_LABELS: Record<SubjectCategory, string> = {
+  PC: "Program Core",
+  PE: "Program Electives",
+  OE: "Open Electives",
+  LAB: "Labs & Practicals",
+  BSC: "Basic Science",
+  ESC: "Engineering Science",
+  HSMC: "Humanities & MOOC",
+};
 import { BookOpen, ChevronDown, ChevronRight, FileText, Search, Sparkles } from "lucide-react";
 
 export default function SyllabusPage() {
@@ -15,6 +25,7 @@ export default function SyllabusPage() {
   const [query, setQuery] = useState("");
   const [expandedSubject, setExpandedSubject] = useState<string | null>(null);
   const [showAllBranches, setShowAllBranches] = useState(false);
+  const [categoryFilter, setCategoryFilter] = useState<SubjectCategory | "ALL">("ALL");
 
   useEffect(() => {
     try {
@@ -52,9 +63,10 @@ export default function SyllabusPage() {
 
   const filteredSubjects = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return subjects;
-    return subjects.filter(
-      (s) =>
+    return subjects.filter((s) => {
+      if (categoryFilter !== "ALL" && (s.category || "PC") !== categoryFilter) return false;
+      if (!q) return true;
+      return (
         s.name.toLowerCase().includes(q) ||
         s.code.toLowerCase().includes(q) ||
         s.modules.some(
@@ -62,8 +74,9 @@ export default function SyllabusPage() {
             m.title.toLowerCase().includes(q) ||
             m.topics.some((t) => t.title.toLowerCase().includes(q))
         )
-    );
-  }, [subjects, query]);
+      );
+    });
+  }, [subjects, query, categoryFilter]);
 
   const branchOptions = showAllBranches ? ALL_BRANCHES : CORE_BRANCHES;
   const activeBranchMeta = ALL_BRANCHES.find((b) => b.code === branch);
@@ -133,6 +146,35 @@ export default function SyllabusPage() {
             ))}
           </div>
 
+          <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100 dark:border-slate-800">
+            <span className="text-xs font-bold uppercase tracking-wider text-slate-500 mr-2">Section</span>
+            <button
+              type="button"
+              onClick={() => setCategoryFilter("ALL")}
+              className={`px-3 py-1 rounded-xl text-xs font-bold border transition-all ${
+                categoryFilter === "ALL"
+                  ? "bg-blue-600 text-white border-blue-600"
+                  : "bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700"
+              }`}
+            >
+              All
+            </button>
+            {(Object.keys(CATEGORY_LABELS) as SubjectCategory[]).map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setCategoryFilter(cat)}
+                className={`px-3 py-1 rounded-xl text-xs font-bold border transition-all ${
+                  categoryFilter === cat
+                    ? "bg-blue-600 text-white border-blue-600"
+                    : "bg-slate-50 dark:bg-slate-800/60 border-slate-200 dark:border-slate-700"
+                }`}
+              >
+                {CATEGORY_LABELS[cat]}
+              </button>
+            ))}
+          </div>
+
           <div className="relative pt-1">
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
@@ -175,6 +217,9 @@ export default function SyllabusPage() {
                       <div className="flex flex-wrap items-center gap-2 mb-1">
                         <span className="px-2.5 py-0.5 rounded-md bg-blue-500/10 text-blue-600 dark:text-blue-400 text-xs font-black">
                           {subject.code}
+                        </span>
+                        <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-[11px] font-bold">
+                          {CATEGORY_LABELS[subject.category || "PC"]}
                         </span>
                         <span className="text-xs text-slate-500 font-semibold">
                           {subject.modules.length} Modules · {topicCount} Topics
