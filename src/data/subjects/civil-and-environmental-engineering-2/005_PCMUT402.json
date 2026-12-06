@@ -4,5 +4,120 @@
   "name": "MECHANICS OF SOLIDS",
   "branchId": "civil-and-environmental-engineering",
   "semester": 2,
-  "modules": []
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Module 1",
+      "topics": [
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t1",
+          "title": "Introduction to Analysis of Deformable Bodies and Types of External Loads - Normal, Shear, Bending and Bearing Stress",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t2",
+          "title": "Linear and Shear Strains, Hooke's Law, Stress-Strain Diagrams",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t3",
+          "title": "Concepts of Isotropy, Orthotropy, and Anisotropy",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t4",
+          "title": "Young's Modulus, Bulk Modulus, Rigidity Modulus, Poisson's Ratio, Relationship Between Elastic Constants",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t5",
+          "title": "Deformation in Axially Loaded Bars - Uniform Cross Section, Varying Cross Section, Dissimilar Materials, Principle of Superposition",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t6",
+          "title": "Thermal Effects in Simple and Composite Bars",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t7",
+          "title": "Shafts: Torsion Theory of Elastic Circular Bars, Assumptions and Limitations, Polar Modulus, Torsional Rigidity, Shaft Design for Torsional Load",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t8",
+          "title": "Beams: Classification, Diagrammatic Conventions for Supports and Loading",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t9",
+          "title": "Differential Equations Between Load, Shear Force, and Bending Moment",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t10",
+          "title": "Shear Force and Bending Moment Diagrams of Cantilever and Simply Supported Beam with Point Load/UDL, Point of Inflection",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t11",
+          "title": "Pure Bending: Flexure Formula for Beams, Assumptions and Limitations, Section Modulus, Flexural Rigidity",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t12",
+          "title": "Shearing Stress Formula for Beams, Shear Stress Distribution in Beam Section, Derivation and Problems for Rectangular Section Only, Assumptions and Limitations",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t13",
+          "title": "Deflection of Beams: Moment-Curvature Relation, Assumptions and Limitations",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t14",
+          "title": "Double Integration Method, Macaulay's Method",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t15",
+          "title": "Stress on an Inclined Plane due to Uniaxial Stress, Biaxial Stress, and Two Normal Stresses Accompanied by Shear Stresses",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t16",
+          "title": "Principal Planes and Stresses, Mohr's Circle of Stress",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t17",
+          "title": "Buckling and Stability of Long Columns, Euler's Buckling/Crippling Load for Columns with Different End Conditions",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "civil-and-environmental-engineering-2-pcmut402-mModule 1-t18",
+          "title": "Euler Equation Derivation for Both Ends Hinged Only, Rankine's Formula",
+          "content": "",
+          "pyqs": []
+        }
+      ]
+    }
+  ]
 }
