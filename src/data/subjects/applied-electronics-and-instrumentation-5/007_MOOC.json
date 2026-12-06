@@ -1,0 +1,68 @@
+{
+  "id": "mooc",
+  "code": "MOOC",
+  "name": "Constitution of India (MOOC)",
+  "title": "Constitution of India (MOOC)",
+  "branchId": "applied-electronics-and-instrumentation",
+  "semester": 5,
+  "credits": 1,
+  "category": "audit",
+  "syllabusUrl": null,
+  "modules": [
+    {
+      "id": "mooc-m1",
+      "title": "Module 1",
+      "topics": [
+        {
+          "id": "mooc-m1-t1",
+          "title": "Module 1 Syllabus & Key Concepts",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "id": "mooc-m2",
+      "title": "Module 2",
+      "topics": [
+        {
+          "id": "mooc-m2-t1",
+          "title": "Module 2 Syllabus & Key Concepts",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "id": "mooc-m3",
+      "title": "Module 3",
+      "topics": [
+        {
+          "id": "mooc-m3-t1",
+          "title": "Module 3 Syllabus & Key Concepts",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "id": "mooc-m4",
+      "title": "Module 4",
+      "topics": [
+        {
+          "id": "mooc-m4-t1",
+          "title": "Module 4 Syllabus & Key Concepts",
+          "content": ""
+        }
+      ]
+    },
+    {
+      "id": "mooc-m5",
+      "title": "Module 5",
+      "topics": [
+        {
+          "id": "mooc-m5-t1",
+          "title": "Module 5 Syllabus & Key Concepts",
+          "content": ""
+        }
+      ]
+    }
+  ]
+}

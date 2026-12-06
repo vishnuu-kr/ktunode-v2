@@ -1,0 +1,954 @@
+[
+  {
+    "id": "pecmt862",
+    "code": "PECMT862",
+    "name": "Large Language Models",
+    "title": "Large Language Models",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1aCZ2d6X2boNAnVV3W7h6a7hFqWMV8gw1/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecmt862-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecmt862-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecmt862-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecmt862-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecmt862-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecmt862-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecmt862-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecmt862-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecmt862-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecmt862-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst861",
+    "code": "PECST861",
+    "name": "Software Architectures",
+    "title": "Software Architectures",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1NiP8PG7-i-PAwlBFSrde4oWGjhb3eOKa/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst861-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst861-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst861-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst861-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst861-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst861-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst861-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst861-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst861-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst861-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst863",
+    "code": "PECST863",
+    "name": "Topics in Security",
+    "title": "Topics in Security",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1n1dbQeZd9GYz3Apb2LMiww4hB_7P3u5D/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst863-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst863-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst863-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst863-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst863-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst863-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst863-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst863-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst863-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst863-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst864",
+    "code": "PECST864",
+    "name": "Computational Complexity",
+    "title": "Computational Complexity",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1OiN3OY07-RTbRdKsdNu2lMLYyqnbyk7E/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst864-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst864-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst864-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst864-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst864-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst864-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst864-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst864-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst864-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst864-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst865",
+    "code": "PECST865",
+    "name": "Next Generation Interaction Design",
+    "title": "Next Generation Interaction Design",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/13umuthsS0r0X8GwUi4HJc29FdpO_sgCz/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst865-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst865-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst865-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst865-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst865-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst865-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst865-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst865-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst865-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst865-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst866",
+    "code": "PECST866",
+    "name": "Speech and Audio Processing",
+    "title": "Speech and Audio Processing",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1qRWsGVZJIBHssK3kSpxKYxltKgRvWhmT/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst866-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst866-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst866-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst866-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst866-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst866-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst866-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst866-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst866-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst866-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst867",
+    "code": "PECST867",
+    "name": "Storage Systems",
+    "title": "Storage Systems",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1BWorY0UJcYBJHtm83ca_L6331WPypY2n/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst867-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst867-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst867-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst867-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst867-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst867-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst867-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst867-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst867-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst867-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst868",
+    "code": "PECST868",
+    "name": "Prompt Engineering",
+    "title": "Prompt Engineering",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1dE4x7mOnhAiwl5HPnpUge-h5GaByfo3Z/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst868-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst868-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst868-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst868-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst868-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst868-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst868-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst868-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst868-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst868-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pecst869",
+    "code": "PECST869",
+    "name": "Computational Number Theory",
+    "title": "Computational Number Theory",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1On1cFmjy_YEnBsmWgPHkNd-ztpMsQIJt/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "pecst869-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "pecst869-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst869-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "pecst869-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst869-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "pecst869-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst869-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "pecst869-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "pecst869-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "pecst869-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oecst831",
+    "code": "OECST831",
+    "name": "Introduction to Algorithm",
+    "title": "Introduction to Algorithm",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "open-elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1NSYyakA_4RMZw0GdejXUj__pwIIeqrfc/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "oecst831-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "oecst831-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst831-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "oecst831-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst831-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "oecst831-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst831-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "oecst831-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst831-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "oecst831-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oecst832",
+    "code": "OECST832",
+    "name": "Web Programming",
+    "title": "Web Programming",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "open-elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1x2JNN1Nw5h0ipoImtEdIuBaHyGg6f6Vb/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "oecst832-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "oecst832-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst832-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "oecst832-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst832-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "oecst832-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst832-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "oecst832-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst832-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "oecst832-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oecst833",
+    "code": "OECST833",
+    "name": "Software Testing",
+    "title": "Software Testing",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "open-elective",
+    "syllabusUrl": "https://drive.google.com/file/d/14omNZv9lKwSUDKCw9mMkQGWc-ntwMV1A/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "oecst833-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "oecst833-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst833-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "oecst833-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst833-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "oecst833-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst833-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "oecst833-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst833-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "oecst833-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oecst834",
+    "code": "OECST834",
+    "name": "Internet of Things",
+    "title": "Internet of Things",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "open-elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1ZbedyrPe1FrdR0d2BQ1Kt9NU3gxaS9XD/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "oecst834-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "oecst834-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst834-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "oecst834-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst834-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "oecst834-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst834-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "oecst834-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst834-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "oecst834-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oecst835",
+    "code": "OECST835",
+    "name": "Computer Graphics",
+    "title": "Computer Graphics",
+    "branchId": "computer-science-and-engineering-ai-and-ml",
+    "semester": 8,
+    "credits": 3,
+    "category": "open-elective",
+    "syllabusUrl": "https://drive.google.com/file/d/1vSGZbrWOjqshw8qO0FKQeSQJtQlgFlKQ/view?usp=drive_link",
+    "modules": [
+      {
+        "id": "oecst835-m1",
+        "title": "Module 1",
+        "topics": [
+          {
+            "id": "oecst835-m1-t1",
+            "title": "Module 1 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst835-m2",
+        "title": "Module 2",
+        "topics": [
+          {
+            "id": "oecst835-m2-t1",
+            "title": "Module 2 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst835-m3",
+        "title": "Module 3",
+        "topics": [
+          {
+            "id": "oecst835-m3-t1",
+            "title": "Module 3 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst835-m4",
+        "title": "Module 4",
+        "topics": [
+          {
+            "id": "oecst835-m4-t1",
+            "title": "Module 4 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      },
+      {
+        "id": "oecst835-m5",
+        "title": "Module 5",
+        "topics": [
+          {
+            "id": "oecst835-m5-t1",
+            "title": "Module 5 Syllabus & Key Concepts",
+            "content": ""
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "id": "pcchl507-chemical-engineering-s5",
+  "code": "PCCHL507",
+  "name": "CHEMICAL REACTION ENGINEERING LAB",
+  "branchId": "chemical-engineering",
+  "semester": 5,
+  "modules": [
+    {
+      "id": "mExperiment 2",
+      "title": "Module Experiment 2",
+      "topics": [
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t1",
+          "title": "Isothermal Batch Reactor",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t2",
+          "title": "Isothermal Plug Flow Reactor",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t3",
+          "title": "Isothermal CSTR",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t4",
+          "title": "Packed Bed Reactor",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t5",
+          "title": "RTD Studies in a Packed Bed Reactor",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t6",
+          "title": "RTD Studies in CSTR",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t7",
+          "title": "RTD Studies in PFR",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t8",
+          "title": "Combined Flow Reactor",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t9",
+          "title": "UV Photo Reactor",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t10",
+          "title": "Determination of Activation Energy",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t11",
+          "title": "Kinetics of Reactions",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t12",
+          "title": "Kinetics of Homogeneous Chemical Reactions Using Simulation Software (MATLAB or SCILAB)",
+          "content": "",
+          "pyqs": []
+        },
+        {
+          "id": "chemical-engineering-5-pcchl507-mModule Experiment 2-t13",
+          "title": "Simulation of Ideal Reactors Using MATLAB",
+          "content": "",
+          "pyqs": []
+        }
+      ]
+    }
+  ]
+}
