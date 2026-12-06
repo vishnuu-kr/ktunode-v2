@@ -5,59 +5,13 @@
  */
 
 import { MAX_SEMESTER } from "@/lib/constants";
+import { siteConfig } from "@/lib/site";
 
-/** Valid branch identifiers for KTU Node */
-export const VALID_BRANCHES = [
-  "aeronautical-engineering",
-  "agriculture-engineering",
-  "applied-electronics-and-instrumentation",
-  "artificial-intelligence",
-  "artificial-intelligence-and-machine-learning",
-  "artificial-intelligence-and-data-science",
-  "automobile-engineering",
-  "biomedical-and-robotic-engineering",
-  "biomedical-engineering",
-  "biotechnology-engineering",
-  "biotechnology-and-biochemical-engineering",
-  "chemical-engineering",
-  "civil-engineering",
-  "civil-and-environmental-engineering",
-  "computer-science-and-business-systems",
-  "computer-science-and-design",
-  "computer-science-and-engineering",
-  "computer-science-and-engineering-ai-and-ml",
-  "computer-science-and-engineering-artificial-intelligence",
-  "computer-science-and-engineering-cyber-security",
-  "computer-science-and-engineering-data-science",
-  "computer-science-and-engineering-internet-of-things-and-cyber-security-including-blockchain-technology",
-  "computer-science-and-engineering-iot",
-  "computer-science-and-engineering-and-business-systems",
-  "cyber-physical-systems",
-  "electrical-and-computer-engineering",
-  "electrical-and-electronics-engineering",
-  "electronics-and-biomedical-engineering",
-  "electronics-and-communication-advanced-communication-technology",
-  "electronics-and-communication-engineering",
-  "electronics-and-computer-engineering",
-  "electronics-engineering-vlsi-design-and-technology",
-  "electronics-and-instrumentation",
-  "food-technology",
-  "industrial-engineering",
-  "information-technology",
-  "instrumentation-and-control",
-  "mechanical-automobile-engineering",
-  "mechanical-engineering",
-  "mechatronics-engineering",
-  "naval-architecture-and-shipbuilding-engineering",
-  "polymer-engineering",
-  "production-engineering",
-  "robotics-and-artificial-intelligence",
-  "robotics-and-automation",
-  "safety-and-fire-engineering"
-] as const;
+/** Valid branch identifiers for KTU Node (derived from siteConfig.branches) */
+export const VALID_BRANCHES = siteConfig.branches.map((b) => b.code);
 
 /** Type representing a valid branch ID */
-export type BranchId = (typeof VALID_BRANCHES)[number];
+export type BranchId = (typeof siteConfig.branches)[number]["code"];
 
 /** localStorage key for persisted session data */
 export const STORAGE_KEY = "ktunode-session";
